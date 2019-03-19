@@ -1,0 +1,223 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Net.Core</name>
+    </assembly>
+    <members>
+        <member name="T:Net.Core.Files.INIFileOperator">
+            <summary>
+            INI文件通用操作类
+            </summary>
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.SetInIFileName(System.String)">
+            <summary>
+            设置文件名称
+            <para>默认使用Config.ini</para>
+            <para>默认路径为Winform可执行文件的所在路径</para>
+            </summary>
+            <param name="FileName"></param>
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.SetFullInIFileName(System.String)">
+            <summary>
+            设置文件完整路径及名称
+            <para>默认使用Config.ini</para>
+            <para>默认路径为Winform可执行文件的所在路径</para>
+            </summary>
+            <param name="FilePath"></param>
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.IniWriteValue(System.String,System.String,System.String)">
+            <summary> 
+            写入INI文件 
+            </summary> 
+            <param name="Section">项目名称(如 [TypeName] )</param> 
+            <param name="Key">键</param> 
+            <param name="Value">值</param> 
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.IniReadValue(System.String,System.String)">
+            <summary> 
+            读出INI文件 
+            </summary> 
+            <param name="Section">项目名称(如 [TypeName] )</param> 
+            <param name="Key">键</param> 
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.ExistINIFile">
+            <summary> 
+            验证文件是否存在 
+            </summary> 
+            <returns>布尔值</returns> 
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.ReadSections(System.String)">
+            <summary>
+            读取section
+            </summary>
+            <param name="iniFilename"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Net.Core.Files.INIFileOperator.ReadSingleSection(System.String,System.String)">
+            <summary>
+            读取指定区域Keys列表。
+            </summary>
+            <param name="Section"></param>
+            <param name="iniFilename"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Net.Core.Files.FileOperation">
+            <summary>
+            通用文件操作类
+            </summary>
+        </member>
+        <member name="M:Net.Core.Files.FileOperation.GetFileSuffix(System.String)">
+            <summary>
+            取得文件后缀名
+            </summary>
+            <param name="FileName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Net.Core.Files.FileOperation.WriteFile(System.String,System.String)">
+            <summary>
+            写入文件,返回异常文本
+            <para>Path-->文件完整路径</para>
+            <para>WriteText-->写入文本</para>
+            <para>不存在则自动创建</para>
+            </summary>
+            <param name="Path"></param>
+            <param name="WriteText"></param>
+        </member>
+        <member name="M:Net.Core.Files.FileOperation.ReadFile(System.String)">
+            <summary>
+            读文件
+            </summary>
+            <param name="Path"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Net.Core.Files.FileOperation.DeleteFolder(System.String)">
+            <summary>
+            删除文件夹目录及文件
+            <para>true-->删除成功</para>
+            <para>false-->发生异常</para>
+            </summary>
+            <param name="dir"></param> 
+            <returns></returns>
+        </member>
+        <member name="T:Net.Core.Files.INIOperatorForPDA">
+            <summary>
+            PDA INI文件通用操作类
+            </summary>
+        </member>
+        <member name="F:Net.Core.Files.INIOperatorForPDA.inipath">
+            <summary>
+            文件路径
+            </summary>
+        </member>
+        <member name="M:Net.Core.Files.INIOperatorForPDA.SetInIFileName(System.String)">
+            <summary>
+            设置文件名称
+            <para>默认使用Config.ini</para>
+            <para>默认路径为Winform可执行文件的所在路径</para>
+            </summary>
+            <param name="FileName"></param>
+        </member>
+        <member name="M:Net.Core.Files.INIOperatorForPDA.IniWriteValue(System.String,System.String,System.String)">
+            <summary>
+            写操作
+            </summary>
+            <param name="strSection">节</param>
+            <param name="strKey">键</param>
+            <param name="strValue">需要写入的值</param>
+        </member>
+        <member name="M:Net.Core.Files.INIOperatorForPDA.IniReadValue(System.String,System.String,System.String)">
+            <summary>
+            读操作
+            </summary>
+            <param name="strSection">节</param>
+            <param name="strKey">键</param>
+            <param name="strDefault">如果未找到相应键对应的值则填入此值</param>
+            <returns>指定键的相应值</returns>
+        </member>
+        <member name="M:Net.Core.Files.INIOperatorForPDA.INICommon(System.Boolean,System.String,System.String,System.String,System.String)">
+            <summary>
+            INI文件解析查找
+            </summary>
+            <param name="isRead"></param>
+            <param name="ApplicationName"></param>
+            <param name="KeyName"></param>
+            <param name="Default"></param>
+            <param name="FileName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Net.Core.Logs.Logger">
+            <summary>
+            Log通用类
+            </summary>
+        </member>
+        <member name="M:Net.Core.Logs.Logger.WorkLog(System.String)">
+            <summary>
+            工作日志
+            </summary>
+            <param name="LogTxt">日志文本</param>
+        </member>
+        <member name="M:Net.Core.Logs.Logger.WarningLog(System.String)">
+            <summary>
+            报警日志
+            </summary>
+            <param name="LogTxt">日志文本</param>
+        </member>
+        <member name="M:Net.Core.Logs.Logger.ErrorLog(System.String)">
+            <summary>
+            错误日志
+            </summary>
+            <param name="LogTxt">日志文本</param>
+        </member>
+        <member name="M:Net.Core.Logs.Logger.NewFileOrNot(System.String)">
+            <summary>
+            1M以内不需要新建
+            </summary>
+            <param name="FileName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Net.Core.Logs.Logger.GetFileWithOutExt(System.String)">
+            <summary>
+            获取不包含扩展名的文件名
+            </summary>
+            <param name="FileName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Net.Core.Logs.LoggerHtm">
+            <summary>
+            Log通用类
+            </summary>
+        </member>
+        <member name="M:Net.Core.Logs.LoggerHtm.WorkLog(System.String)">
+            <summary>
+            工作日志
+            </summary>
+            <param name="LogTxt">日志文本</param>
+        </member>
+        <member name="M:Net.Core.Logs.LoggerHtm.WarningLog(System.String)">
+            <summary>
+            报警日志
+            </summary>
+            <param name="LogTxt">日志文本</param>
+        </member>
+        <member name="M:Net.Core.Logs.LoggerHtm.ErrorLog(System.String)">
+            <summary>
+            错误日志
+            </summary>
+            <param name="LogTxt">日志文本</param>
+        </member>
+        <member name="M:Net.Core.Logs.LoggerHtm.NewFileOrNot(System.String)">
+            <summary>
+            1M以内不需要新建
+            </summary>
+            <param name="FileName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Net.Core.Logs.LoggerHtm.GetFileWithOutExt(System.String)">
+            <summary>
+            获取不包含扩展名的文件名
+            </summary>
+            <param name="FileName"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
