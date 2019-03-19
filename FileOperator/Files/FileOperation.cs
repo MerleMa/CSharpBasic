@@ -6,7 +6,7 @@ using System.IO;
 namespace Net.Core.Files
 {
     /// <summary>
-    /// 通用文件操作类
+    /// 通用文件操作类,新版
     /// </summary>
     public class FileOperation
     {
