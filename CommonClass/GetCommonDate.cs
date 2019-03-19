@@ -8,7 +8,7 @@ namespace CommonClass
     public class GetCommonDate
     {
         /// <summary>
-        /// add
+        /// add,new
         /// </summary>
         /// <returns></returns>
         public string GetCommonDate()
