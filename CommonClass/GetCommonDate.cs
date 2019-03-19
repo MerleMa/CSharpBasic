@@ -7,6 +7,10 @@ namespace CommonClass
 {
     public class GetCommonDate
     {
+        /// <summary>
+        /// add
+        /// </summary>
+        /// <returns></returns>
         public string GetCommonDate()
         {
             return DateTime.Now.ToShortDateString();
